@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>JavaScript Trivia Bot</title>
+    <!-- CSS link -->
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <div class="bot-avatar">🤖</div>
+        <h1>JavaScript Trivia Bot</h1>
+        <p>Click "Run Bot" to start the conversation</p>
+      </div>
+
+      <div class="chat-box" id="chatBox"></div>
+
+      <div class="controls">
+        <button class="btn-run" onclick="runBot()">▶ Run Bot</button>
+        <button class="btn-reset" onclick="resetBot()">↺ Reset</button>
+        <button class="btn-code" onclick="toggleCode()">{ } View Code</button>
+      </div>
+
+      <div class="code-panel" id="codePanel">
+        <pre><span class="cm">// ─── JavaScript Trivia Bot ───────────────────────────────</span>
+
+<span class="cm">// Step 1: Greeting</span>
+<span class="fn">console</span>.log(<span class="str">"Hello! I'm your coding fun fact guide!"</span>);
+
+<span class="cm">// Step 2: Bot Variables</span>
+<span class="kw">const</span> <span class="var">botName</span>         = <span class="str">"ByteBot"</span>;
+<span class="kw">const</span> <span class="var">botLocation</span>     = <span class="str">"the Cloud"</span>;
+<span class="kw">const</span> <span class="var">favoriteLanguage</span> = <span class="str">"JavaScript"</span>;
+
+<span class="cm">// Step 3 & 4: Bot Introduction</span>
+<span class="fn">console</span>.log(<span class="str">`My name is <span class="kw">${</span><span class="var">botName</span><span class="kw">}</span> and I live on <span class="kw">${</span><span class="var">botLocation</span><span class="kw">}</span>.`</span>);
+<span class="fn">console</span>.log(<span class="str">`My favorite programming language is <span class="kw">${</span><span class="var">favoriteLanguage</span><span class="kw">}</span>.`</span>);
+
+<span class="cm">// Step 5 & 6: Fact #1</span>
+<span class="kw">let</span> <span class="var">codingFact</span> = <span class="str">`<span class="kw">${</span><span class="var">favoriteLanguage</span><span class="kw">}</span> was created in just 10 days by Brendan Eich in 1995!`</span>;
+<span class="fn">console</span>.log(<span class="var">codingFact</span>);
+
+<span class="cm">// Step 7 & 8: Fact #2</span>
+<span class="var">codingFact</span> = <span class="str">`<span class="kw">${</span><span class="var">favoriteLanguage</span><span class="kw">}</span> is the only programming language that runs natively in all browsers.`</span>;
+<span class="fn">console</span>.log(<span class="var">codingFact</span>);
+
+<span class="cm">// Step 9 & 10: Fact #3</span>
+<span class="var">codingFact</span> = <span class="str">`<span class="kw">${</span><span class="var">favoriteLanguage</span><span class="kw">}</span> is used by over 98% of all websites for client-side logic!`</span>;
+<span class="fn">console</span>.log(<span class="var">codingFact</span>);
+
+<span class="cm">// Step 11: Farewell</span>
+<span class="fn">console</span>.log(<span class="str">`It was fun sharing these facts with you. Goodbye! - <span class="kw">${</span><span class="var">botName</span><span class="kw">}</span> from <span class="kw">${</span><span class="var">botLocation</span><span class="kw">}</span>.`</span>);</pre>
+      </div>
+
+      <div class="tests-panel" id="testsPanel" style="display: none">
+        <div class="tests-title">✅ Test Results</div>
+        <div id="testList"></div>
+        <div class="pass-count" id="passCount"></div>
+      </div>
+    </div>
+
+    <!-- JS link -->
+    <script src="script.js"></script>
+  </body>
+</html>
